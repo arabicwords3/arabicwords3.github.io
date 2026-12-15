@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Арабские слова — мод для Minecraft</title><link rel="stylesheet" href="style.css">
-<!-- сюда вставьте мета-тег подтверждения домена PayraPay -->
+<meta name="cryptoproc-verify" content="cp_6a8f9d2c4e5b">
 </head><body>
 <header><p class="ar" lang="ar" dir="rtl">حَجَرٌ</p><h1>Арабские слова</h1><p>Учите арабский прямо во время игры: озвучка и подписи предметов, блоков, мобов и биомов</p></header>
 <main>
 <div class="card" id="buy"><h2>Купить лицензию · <span data-c="PRICE"></span> ₽</h2>
-<p class="muted">10 минут бесплатно, потом разовая оплата по СБП или картой.</p>
+<p class="muted">10 минут бесплатно, потом разовая оплата на странице платёжного сервиса.</p>
 <input type="text" id="nick" maxlength="40" placeholder="Имя игрока в Minecraft">
 <input type="text" id="device" maxlength="2" placeholder="Код устройства из игры, напр. M3">
+<input type="text" id="email" maxlength="190" inputmode="email" placeholder="Почта (требует платёжный сервис, нигде не храним)">
 <label><input type="checkbox" id="ok">Принимаю <a href="offer.html" target="_blank">оферту</a> и <a href="privacy.html" target="_blank">согласие на обработку данных</a></label>
 <button id="pay">Оплатить</button><div id="out"></div></div>
 <div class="card"><a class="btn" id="dl" download>Скачать мод</a></div>
@@ -21,7 +22,7 @@
 <li>Берите предметы, стройте, гуляйте: мод озвучивает и подписывает слова.</li>
 <li>Настройки открывает книжка настроек.</li>
 <li>Для покупки: <b>/arwords:license</b> → «Купить лицензию» → «Показать QR-код». Встаньте на открытом безопасном месте.</li>
-<li>Сделайте скриншот, откройте его в Google Lens и перейдите по ссылке. Вернуться в игру: кнопка прыжка.</li>
+<li>Отсканируйте QR камерой другого телефона или сделайте скриншот и откройте его в Google Lens («Объектив»), затем перейдите по ссылке. Вернуться в игру: кнопка прыжка.</li>
 <li>Оплатите, получите код и введите его: <b>/arwords:license</b> → «Ввести код».</li></ol></details>
 <div class="card" id="media" hidden><h2>Фото и видео</h2><div id="video"></div><div class="grid" id="photos"></div></div>
 <div class="card"><h2>Отзывы</h2><div id="reviews"><p class="muted">Пока отзывов нет.</p></div><p><a data-tg>Оставить отзыв в Telegram</a></p></div>

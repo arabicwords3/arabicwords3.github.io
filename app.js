@@ -34,7 +34,7 @@ $("pay").onclick = async () => {
   $("pay").disabled = true;
   say("Подождите…");
   try {
-    const r = await api({ action: "create", nick: $("nick").value, device: $("device").value });
+    const r = await api({ action: "create", nick: $("nick").value, device: $("device").value, email: $("email").value });
     if (r.paid) say("Уже оплачено. Ваш код: " + r.code);
     else location.href = r.url;
   } catch (e) { say(e.message === "Failed to fetch" ? "Нет связи с сервером. Попробуйте позже." : e.message); }
